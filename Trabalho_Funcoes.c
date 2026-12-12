@@ -1,4 +1,5 @@
 //por Gustavo Mendes De Ornelas
+
 //4.1 Crie uma função eh_primo que recebe um inteiro n e retorna se ele é primo ou não.
 
 #include<stdio.h>
